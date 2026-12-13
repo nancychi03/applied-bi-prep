@@ -4,6 +4,7 @@ In this video, you'll bring an update from GitHub onto Tufts HPC,
 edit a file in VS Code, and send your change back to GitHub.
 
 ## Update from GitHub
+today i am working on the Tufts cluster.
 
 ## My Learning Notes
 
