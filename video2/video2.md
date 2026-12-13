@@ -5,6 +5,7 @@ edit a file in VS Code, and send your change back to GitHub.
 
 ## Update from GitHub
 today i am working on the Tufts cluster.
+i used git pull to bring an update onto HPC.
 
 ## My Learning Notes
 
